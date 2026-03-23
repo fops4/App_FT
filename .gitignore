@@ -1,0 +1,24 @@
+# Dépendances
+node_modules/
+**/node_modules/
+
+# Variables d'environnement
+.env
+.env.example
+.env.*.local
+.env.production
+.env.development
+
+# Build React
+build/
+dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Divers
+.DS_Store
+.cache/
+.vscode/
